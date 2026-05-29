@@ -69,7 +69,7 @@ export const TopBar = () => {
               src={u.avatar} 
               title={u.name}
               alt={u.name}
-              className={`w-8 h-8 rounded-full border-2 border-white ${u.id === currentUser.id ? 'ring-2 ring-monday-primary ring-offset-1' : ''}`}
+              className={`w-8 h-8 rounded-full border-2 border-white ${currentUser && u.id === currentUser.id ? 'ring-2 ring-monday-primary ring-offset-1' : ''}`}
             />
           ))}
         </div>
